@@ -11,4 +11,4 @@ the controller to dim the lights above 30 °C and turn them off at 33.5 °C.
 We also revised when the controller switched to the backup CO2 sensor after the primary sensor froze.
 The updated controller met the CO2 requirement on all three test runs. The mean absolute temperature error was about 0.32 °C in each run
 
-Code not included per course policy. Code available on request.
+Code not included per course policy. Code can be shown upon request.
